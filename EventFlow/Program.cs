@@ -6,6 +6,10 @@ class Program
     {
 
         // --------------- Test Code for EventDetail Class -----------------
+
+        // Test if the Id exists in the dictionary and print the event details if found
+        int idCheck = 2;
+
         List<EventDetail> eventDetails = new List<EventDetail>
         {
             new EventDetail(1, "Jazz", "Sundsvall", "Music", "A great jazz concert", new DateTime(2027, 6, 15)),
@@ -29,7 +33,6 @@ class Program
             }
         }
 
-        int idCheck = 2;
         if (EventId.TryGetValue(idCheck, out EventDetail foundEvent))
         {
             Console.WriteLine($"Event with ID {idCheck} found:\n{foundEvent.GetEventDetail()}");
