@@ -4,6 +4,8 @@ class Program
 {
     static void Main(string[] args)
     {
+
+        // --------------- Test Code for EventDetail Class -----------------
         List<EventDetail> eventDetails = new List<EventDetail>
         {
             new EventDetail(1, "Jazz", "Sundsvall", "Music", "A great jazz concert", new DateTime(2027, 6, 15)),
@@ -27,7 +29,7 @@ class Program
             }
         }
 
-        int idCheck = 99;
+        int idCheck = 2;
         if (EventId.TryGetValue(idCheck, out EventDetail foundEvent))
         {
             Console.WriteLine($"Event with ID {idCheck} found:\n{foundEvent.GetEventDetail()}");
@@ -37,5 +39,6 @@ class Program
         {
             Console.WriteLine($"Event with ID {idCheck} not found.");
         }
+        // --------------- End of Test Code for EventDetail Class -----------------
     }
 }
