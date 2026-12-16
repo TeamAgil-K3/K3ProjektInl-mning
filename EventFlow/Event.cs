@@ -1,6 +1,6 @@
 ﻿namespace EventFlow.Models;
 
-public class EventItem
+public class Event
 {
     public int Id { get; }
     public string Title { get; }
@@ -10,7 +10,7 @@ public class EventItem
     public string Organizer { get; }
     public string Location { get; }
 
-    public EventItem(
+    public Event(
         int id,
         string title,
         string description,
