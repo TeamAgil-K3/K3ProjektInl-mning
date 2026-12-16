@@ -8,7 +8,7 @@ class Program
         // --------------- Test Code for EventDetail Class -----------------
 
         // Test if the Id exists in the dictionary and print the event details if found
-        int idCheck = 2;
+        int idCheck = 99;
 
         List<EventDetail> eventDetails = new List<EventDetail>
         {
@@ -33,7 +33,7 @@ class Program
             }
         }
 
-        if (EventId.TryGetValue(idCheck, out EventDetail foundEvent))
+        if (EventId.TryGetValue(idCheck, out EventDetail? foundEvent))
         {
             Console.WriteLine($"Event with ID {idCheck} found:\n{foundEvent.GetEventDetail()}");
 
