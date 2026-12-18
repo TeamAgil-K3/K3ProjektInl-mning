@@ -12,7 +12,7 @@ class Program
             new(1, "Kodkväll i C#", "Bygga konsolappar tillsammans.", new DateTime(2027, 3, 10, 18, 0, 0), "Teknik", "Kodklubben", "Stadsbiblioteket"),
             new(2, "Vårmarknad i hamnen", "Hantverk, musik och fika.", new DateTime(2027, 4, 4, 11, 0, 0), "Kultur", "Hamnföreningen", "Inre hamnen"),
             new(3, ".NET & LINQ Workshop", "Praktisk kodning med samlingar.", new DateTime(2026, 11, 16, 17, 30, 0), "Teknik", "DevGuild", "Teknikhuset"),
-            new(3, ".NET & LINQ Workshop 2", "fördjupande Praktisk kodning med samlingar.", new DateTime(2027, 2, 20, 17, 30, 0), "Teknik", "DevGuild", "Teknikhuset")
+            new(4, ".NET & LINQ Workshop 2", "fördjupande Praktisk kodning med samlingar.", new DateTime(2027, 2, 20, 17, 30, 0), "Teknik", "DevGuild", "Teknikhuset")
         ];
 
         var upcomingTeknik = EventQueries.GetUpcomingEvents(
